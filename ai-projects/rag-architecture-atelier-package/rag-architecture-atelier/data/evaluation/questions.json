@@ -1,0 +1,356 @@
+[
+ {
+  "id": "q01",
+  "category": "direct",
+  "question": "How many days of annual leave do employees get?",
+  "gold_docs": [
+   "d08"
+  ],
+  "keywords": [
+   "24"
+  ],
+  "abstain": false,
+  "tools": [
+   "vector"
+  ]
+ },
+ {
+  "id": "q02",
+  "category": "direct",
+  "question": "Where is Northwind Robotics headquartered?",
+  "gold_docs": [
+   "d01"
+  ],
+  "keywords": [
+   "Pune"
+  ],
+  "abstain": false,
+  "tools": [
+   "vector"
+  ]
+ },
+ {
+  "id": "q03",
+  "category": "direct",
+  "question": "How long is the hardware warranty?",
+  "gold_docs": [
+   "d14"
+  ],
+  "keywords": [
+   "24 months"
+  ],
+  "abstain": false,
+  "tools": [
+   "vector"
+  ]
+ },
+ {
+  "id": "q04",
+  "category": "single",
+  "question": "What caused the March 2025 Mapping Service outage?",
+  "gold_docs": [
+   "d07"
+  ],
+  "keywords": [
+   "certificate"
+  ],
+  "abstain": false,
+  "tools": [
+   "vector"
+  ]
+ },
+ {
+  "id": "q05",
+  "category": "single",
+  "question": "What are the remote work rules outside India?",
+  "gold_docs": [
+   "d09"
+  ],
+  "keywords": [
+   "approval"
+  ],
+  "abstain": false,
+  "tools": [
+   "vector"
+  ]
+ },
+ {
+  "id": "q06",
+  "category": "single",
+  "question": "What certification does Project Cedar hold?",
+  "gold_docs": [
+   "d11"
+  ],
+  "keywords": [
+   "ISO 13485"
+  ],
+  "abstain": false,
+  "tools": [
+   "vector"
+  ]
+ },
+ {
+  "id": "q07",
+  "category": "cross",
+  "question": "Who leads the team that builds Project Atlas, and which division owns it?",
+  "gold_docs": [
+   "d02",
+   "d04"
+  ],
+  "keywords": [
+   "Rohan Das",
+   "Warehouse Automation"
+  ],
+  "abstain": false,
+  "tools": [
+   "vector",
+   "graph_local"
+  ]
+ },
+ {
+  "id": "q08",
+  "category": "cross",
+  "question": "Which service does Project Beacon depend on and who owns it?",
+  "gold_docs": [
+   "d05",
+   "d06"
+  ],
+  "keywords": [
+   "Vision Service",
+   "Platform Team"
+  ],
+  "abstain": false,
+  "tools": [
+   "vector",
+   "graph_local"
+  ]
+ },
+ {
+  "id": "q09",
+  "category": "cross",
+  "question": "Which team builds Project Cedar and who leads that team?",
+  "gold_docs": [
+   "d03",
+   "d12"
+  ],
+  "keywords": [
+   "Team Heron",
+   "Kavya Menon"
+  ],
+  "abstain": false,
+  "tools": [
+   "vector",
+   "graph_local"
+  ]
+ },
+ {
+  "id": "q10",
+  "category": "multihop",
+  "question": "Which team owns the service that Project Atlas depends on for navigation, and who leads that team?",
+  "gold_docs": [
+   "d04",
+   "d06",
+   "d12"
+  ],
+  "keywords": [
+   "Platform Team",
+   "Sana Iqbal"
+  ],
+  "abstain": false,
+  "tools": [
+   "graph_local"
+  ]
+ },
+ {
+  "id": "q11",
+  "category": "multihop",
+  "question": "Which executive does the lead of the division that owns Project Atlas report to?",
+  "gold_docs": [
+   "d02",
+   "d01"
+  ],
+  "keywords": [
+   "Meera Rao"
+  ],
+  "abstain": false,
+  "tools": [
+   "graph_local"
+  ]
+ },
+ {
+  "id": "q12",
+  "category": "multihop",
+  "question": "Which resource does the Vision Service that Project Beacon depends on rely on?",
+  "gold_docs": [
+   "d05",
+   "d06"
+  ],
+  "keywords": [
+   "GPU Cluster"
+  ],
+  "abstain": false,
+  "tools": [
+   "graph_local"
+  ]
+ },
+ {
+  "id": "q13",
+  "category": "global",
+  "question": "What are the main themes across the strategy and operations documents?",
+  "gold_docs": [
+   "d13",
+   "d07",
+   "d10",
+   "d06"
+  ],
+  "keywords": [
+   "reliability"
+  ],
+  "abstain": false,
+  "tools": [
+   "graph_global"
+  ]
+ },
+ {
+  "id": "q14",
+  "category": "global",
+  "question": "Which teams appear most central across the organisation?",
+  "gold_docs": [
+   "d06",
+   "d12",
+   "d02",
+   "d03"
+  ],
+  "keywords": [
+   "Platform Team"
+  ],
+  "abstain": false,
+  "tools": [
+   "graph_global"
+  ]
+ },
+ {
+  "id": "q15",
+  "category": "global",
+  "question": "How is reliability addressed across the organisation?",
+  "gold_docs": [
+   "d13",
+   "d07",
+   "d10"
+  ],
+  "keywords": [
+   "incident"
+  ],
+  "abstain": false,
+  "tools": [
+   "graph_global"
+  ]
+ },
+ {
+  "id": "q16",
+  "category": "ambiguous",
+  "question": "Who leads the team?",
+  "gold_docs": [],
+  "keywords": [],
+  "abstain": true,
+  "tools": []
+ },
+ {
+  "id": "q17",
+  "category": "ambiguous",
+  "question": "What does it depend on?",
+  "gold_docs": [],
+  "keywords": [],
+  "abstain": true,
+  "tools": []
+ },
+ {
+  "id": "q18",
+  "category": "ambiguous",
+  "question": "When did it launch?",
+  "gold_docs": [],
+  "keywords": [],
+  "abstain": true,
+  "tools": []
+ },
+ {
+  "id": "q19",
+  "category": "missing",
+  "question": "What is the salary of the chief executive officer?",
+  "gold_docs": [],
+  "keywords": [],
+  "abstain": true,
+  "tools": []
+ },
+ {
+  "id": "q20",
+  "category": "missing",
+  "question": "What is the launch date of Project Beacon?",
+  "gold_docs": [],
+  "keywords": [],
+  "abstain": true,
+  "tools": []
+ },
+ {
+  "id": "q21",
+  "category": "missing",
+  "question": "How many employees work in Southeast Asia?",
+  "gold_docs": [],
+  "keywords": [],
+  "abstain": true,
+  "tools": []
+ },
+ {
+  "id": "q22",
+  "category": "multisource",
+  "question": "Which project has the largest budget and which service does it depend on?",
+  "gold_docs": [
+   "d11"
+  ],
+  "keywords": [
+   "Project Cedar",
+   "Vision Service"
+  ],
+  "abstain": false,
+  "tools": [
+   "sql",
+   "vector"
+  ]
+ },
+ {
+  "id": "q23",
+  "category": "multisource",
+  "question": "What is the current status of the service that caused the March 2025 incident and who owns it?",
+  "gold_docs": [
+   "d07",
+   "d06"
+  ],
+  "keywords": [
+   "Mapping Service",
+   "degraded",
+   "Platform Team"
+  ],
+  "abstain": false,
+  "tools": [
+   "vector",
+   "api"
+  ]
+ },
+ {
+  "id": "q24",
+  "category": "multisource",
+  "question": "Which division has the highest total project budget and who leads it?",
+  "gold_docs": [
+   "d03"
+  ],
+  "keywords": [
+   "Medical Devices",
+   "Lina Fernandes"
+  ],
+  "abstain": false,
+  "tools": [
+   "sql",
+   "vector"
+  ]
+ }
+]

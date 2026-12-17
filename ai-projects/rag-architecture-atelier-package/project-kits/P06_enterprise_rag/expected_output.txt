@@ -1,0 +1,18 @@
+
+Q: How many days of annual leave do employees get? [role=public]
+A: I cannot find this in the provided sources.
+   cited: - | abstained: True
+
+Q: How many days of annual leave do employees get? [role=hr]
+A: Employees receive 24 days of annual leave each year. [d08#0] Employees work from the office three days a week under the hybrid policy. [d09#0] Parental leave is 26 weeks. [d08#0] Up to 5 unused days may be carried over to the next year. [d08#0]
+   cited: ['d08#0', 'd09#0'] | abstained: False
+rejected invalid query: query must be a non-empty string
+rejected invalid query: query longer than 1000 characters
+rejected unknown role: unknown role: root
+
+benchmark (MEASURED ON THIS DATASET, 1 repeat; see reports/benchmark_results.md):
+  Traditional RAG (dense)            correct=0.38
+  Traditional RAG (hybrid+rerank)    correct=0.33
+  GraphRAG                           correct=0.62
+  Agentic RAG                        correct=0.96
+  Hybrid vector+graph                correct=0.54

@@ -1,0 +1,65 @@
+RAG|Retrieval-Augmented Generation: retrieve evidence at question time, then generate from it.
+Chunk|A retrievable unit of a document, often with overlap and metadata.
+Embedding|A vector representing meaning (or, in the mock, hashed words) used for similarity search.
+Cosine similarity|Angle-based similarity between two vectors; equals dot product on unit vectors.
+Top-k|The k highest-scoring results returned by retrieval.
+Vector database|A store that indexes vectors and returns nearest neighbours with metadata filtering.
+HNSW|Hierarchical Navigable Small World: a layered graph index for approximate nearest-neighbour search.
+IVF|Inverted File index: partitions vectors into lists and scans only some at query time.
+ANN|Approximate nearest neighbour search: faster than exact, may miss true neighbours.
+BM25|A classic sparse ranking function based on term frequency and rarity.
+Dense retrieval|Retrieval by embedding similarity.
+Sparse retrieval|Retrieval by exact term matching.
+Hybrid retrieval|Combining dense and sparse results, often with RRF.
+RRF|Reciprocal Rank Fusion: merges ranked lists by summing 1/(k+rank).
+MMR|Maximal Marginal Relevance: picks results that are relevant and not redundant.
+Reranker|A model that rescores query-chunk pairs, usually more accurately but slower.
+Cross-encoder|A model that reads query and passage together to score relevance.
+Context window|The maximum tokens a model can read in one request.
+Grounding|Basing an answer on supplied evidence and citing it.
+Hallucination|A fluent statement not supported by evidence or reality.
+Abstention|Declining to answer when the evidence is insufficient.
+Knowledge graph|Entities as nodes and typed relationships as edges.
+Triple|A fact written (subject, predicate, object).
+Entity resolution|Merging different mentions that refer to the same entity.
+Provenance|The source of a fact, such as the originating chunk.
+Hop|One edge in a graph path.
+Multi-hop question|A question needing several linked facts.
+Community|A densely connected group of nodes in a graph.
+Modularity|A measure of how well a graph splits into communities.
+Leiden|A community detection algorithm used by GraphRAG indexing.
+Community report|A summary of one community, used for global search.
+Local search|GraphRAG mode that explores neighbours of specific entities.
+Global search|GraphRAG mode that answers corpus-wide questions from community summaries.
+Cypher|A graph query language whose patterns use parentheses for nodes and arrows for relationships.
+GraphRAG|RAG that retrieves from a knowledge graph and community summaries.
+Agentic RAG|RAG with a bounded loop that plans, retrieves, grades and rewrites.
+Planner|Component that breaks a question into information needs.
+Router|Component that chooses which tool to use.
+Grader|Component that judges whether evidence is sufficient.
+Query rewriting|Reformulating a query to retrieve missing evidence.
+Tool registry|A set of tools with schemas that an agent may call.
+Iteration budget|A hard limit on loop passes.
+Tool-call budget|A hard limit on tool invocations.
+Evidence ledger|De-duplicated evidence with provenance for one question.
+Prompt injection|Instructions hidden in data that try to steer the model.
+ACL|Access control list: who may read what.
+Least privilege|Giving a component only the access it needs.
+Precision@k|Share of the top k results that are relevant.
+Recall@k|Share of all relevant items found in the top k.
+MRR|Mean Reciprocal Rank: average of 1/rank of the first relevant result.
+nDCG|Normalised Discounted Cumulative Gain: ranking quality with graded relevance.
+Groundedness|How well an answer is supported by its evidence.
+Held-out set|Test questions kept apart from system development.
+Mock mode|Deterministic stand-in components used so the repo runs offline.
+Fixture|A small fixed dataset used for tests and benchmarks.
+Observability|Logs, metrics and traces that explain system behaviour.
+Semantic chunking|Splitting where meaning shifts.
+Parent-child chunking|Retrieve small chunks, return their larger parent.
+Query expansion|Adding related terms to a query.
+Corrective RAG|A pattern that grades retrieved evidence and corrects poor retrieval.
+Latency|Time taken to answer.
+Token|A sub-word unit processed by an LLM.
+Fine-tuning|Further training a model on specific data.
+Idempotent|Safe to run repeatedly with the same result.
+Cache|Stored results reused to save time or cost.

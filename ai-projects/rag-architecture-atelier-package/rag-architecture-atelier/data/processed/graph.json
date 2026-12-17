@@ -1,0 +1,219 @@
+{
+ "edges": [
+  [
+   "Meera Rao",
+   "ceo_of",
+   "Northwind Robotics",
+   "d01#0",
+   0.7
+  ],
+  [
+   "Northwind Robotics",
+   "headquartered_in",
+   "Pune",
+   "d01#0",
+   0.9
+  ],
+  [
+   "Arjun Mehta",
+   "leads",
+   "Warehouse Automation",
+   "d02#0",
+   0.9
+  ],
+  [
+   "Arjun Mehta",
+   "reports_to",
+   "Meera Rao",
+   "d02#0",
+   0.9
+  ],
+  [
+   "Warehouse Automation",
+   "owns",
+   "Project Atlas",
+   "d02#0",
+   0.9
+  ],
+  [
+   "Warehouse Automation",
+   "owns",
+   "Project Beacon",
+   "d02#0",
+   0.9
+  ],
+  [
+   "Team Falcon",
+   "builds",
+   "Project Atlas",
+   "d02#0",
+   0.9
+  ],
+  [
+   "Project Atlas",
+   "depends_on",
+   "Fleet API",
+   "d04#0",
+   0.9
+  ],
+  [
+   "Project Atlas",
+   "depends_on",
+   "Navigation Service",
+   "d04#0",
+   0.9
+  ],
+  [
+   "Project Beacon",
+   "depends_on",
+   "Vision Service",
+   "d05#0",
+   0.9
+  ],
+  [
+   "Lina Fernandes",
+   "leads",
+   "Medical Devices",
+   "d03#0",
+   0.9
+  ],
+  [
+   "Lina Fernandes",
+   "reports_to",
+   "Meera Rao",
+   "d03#0",
+   0.9
+  ],
+  [
+   "Medical Devices",
+   "owns",
+   "Project Cedar",
+   "d03#0",
+   0.9
+  ],
+  [
+   "Project Cedar",
+   "depends_on",
+   "Safety Certification Process",
+   "d11#0",
+   0.9
+  ],
+  [
+   "Project Cedar",
+   "depends_on",
+   "Vision Service",
+   "d11#0",
+   0.9
+  ],
+  [
+   "Team Heron",
+   "builds",
+   "Project Cedar",
+   "d03#0",
+   0.9
+  ],
+  [
+   "Navigation Service",
+   "depends_on",
+   "Mapping Service",
+   "d06#0",
+   0.9
+  ],
+  [
+   "Rohan Das",
+   "leads",
+   "Team Falcon",
+   "d04#0",
+   0.9
+  ],
+  [
+   "Priya Nair",
+   "leads",
+   "Team Osprey",
+   "d05#0",
+   0.9
+  ],
+  [
+   "Team Osprey",
+   "builds",
+   "Project Beacon",
+   "d05#0",
+   0.9
+  ],
+  [
+   "Vision Service",
+   "depends_on",
+   "GPU Cluster",
+   "d06#0",
+   0.9
+  ],
+  [
+   "Mapping Service",
+   "disrupted",
+   "Navigation Service",
+   "d07#0",
+   0.9
+  ],
+  [
+   "Platform Team",
+   "owns",
+   "Navigation Service",
+   "d06#0",
+   0.9
+  ],
+  [
+   "Platform Team",
+   "owns",
+   "Vision Service",
+   "d06#0",
+   0.9
+  ],
+  [
+   "Platform Team",
+   "owns",
+   "Mapping Service",
+   "d06#1",
+   0.9
+  ],
+  [
+   "Platform Team",
+   "can_access",
+   "GPU Cluster",
+   "d10#0",
+   0.9
+  ],
+  [
+   "Integration Team",
+   "owns",
+   "Fleet API",
+   "d06#1",
+   0.9
+  ],
+  [
+   "Kavya Menon",
+   "leads",
+   "Team Heron",
+   "d12#0",
+   0.9
+  ],
+  [
+   "Sana Iqbal",
+   "leads",
+   "Platform Team",
+   "d12#0",
+   0.9
+  ],
+  [
+   "Vikram Rao",
+   "leads",
+   "Integration Team",
+   "d12#0",
+   0.9
+  ]
+ ],
+ "aliases": {
+  "Atlas": "Project Atlas",
+  "Beacon": "Project Beacon",
+  "Cedar": "Project Cedar"
+ }
+}

@@ -1,0 +1,10 @@
+numpy>=1.26
+networkx>=3.2
+pytest>=8.0
+# Optional extensions (NOT needed for mock mode):
+# fastapi>=0.110        # api/main.py
+# httpx                 # FastAPI TestClient
+# sentence-transformers # real embeddings (downloads a model)
+# neo4j                 # real graph database
+# faiss-cpu / chromadb  # ANN vector index
+# langgraph             # framework version of the agent loop

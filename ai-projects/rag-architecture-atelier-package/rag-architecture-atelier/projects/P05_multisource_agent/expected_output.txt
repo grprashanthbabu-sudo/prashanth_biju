@@ -1,0 +1,17 @@
+
+Q: Which project has the largest budget and which service does it depend on?
+A: Project Cedar depends on Vision Service. [graph:Project Cedar|depends_on|Vision Service] Project Beacon depends on Vision Service. [graph:Project Cedar|depends_on|Vision Service>Project Beacon|depends_on|Vision Service] Vision Service depends on GPU Cluster. [graph:Project Cedar|depends_on|Vision Service>Vision Service|depends_on|GPU Cluster] Project Beacon depends on the Vision Service. [d05#0] Project Cedar depends on the Vision Service and the Safety Certification Process. [d11#0] SQL result for largest_budget_project: name=Project Cedar; division=Medical Devices; budget_musd=6.5 [sql:largest_budget_project] The Navigation Service depends on the Mapping Service. [d06#0] The Vision Service depends on the GPU Cluster. [d06#0]
+   cited: ['d05#0', 'd06#0', 'd11#0', 'graph:Project Cedar|depends_on|Vision Service', 'graph:Project Cedar|depends_on|Vision Service>Project Beacon|depends_on|Vision Service', 'graph:Project Cedar|depends_on|Vision Service>Vision Service|depends_on|GPU Cluster', 'sql:largest_budget_project'] | abstained: False
+   tools: ['sql_query', 'graph_local']
+
+Q: Which division has the highest total project budget and who leads it?
+A: SQL result for top_division_by_budget: division=Medical Devices; total=6.5 [sql:top_division_by_budget] Lina Fernandes leads Medical Devices. [graph:Lina Fernandes|leads|Medical Devices] The Warehouse Automation division is led by Arjun Mehta. [d02#0] The Warehouse Automation division owns Project Atlas and Project Beacon. [d02#0] The Medical Devices division is led by Dr. Lina Fernandes. [d03#0] The Medical Devices division owns Project Cedar. [d03#0] Team Falcon builds Project Atlas. [d02#0] Team Heron builds Project Cedar. [d03#0]
+   cited: ['d02#0', 'd03#0', 'graph:Lina Fernandes|leads|Medical Devices', 'sql:top_division_by_budget'] | abstained: False
+   tools: ['sql_query', 'graph_local']
+
+Q: What is the current status of the service that caused the March 2025 incident and who owns it?
+A: On 12 March 2025 a Mapping Service outage disrupted the Navigation Service. [d07#0] Platform Team owns Mapping Service. [graph:Platform Team|owns|Mapping Service] Platform Team owns Vision Service. [graph:Platform Team|owns|Mapping Service>Platform Team|owns|Vision Service] Mapping Service service status is degraded with 30 day uptime 98.7 percent. [api:Mapping Service] The Navigation Service is owned by the Platform Team. [d06#0] The Vision Service is owned by the Platform Team. [d06#0] The Mapping Service is owned by the Platform Team. [d06#1] Reliability is a recurring theme in service ownership, security policy and incident reviews. [d13#1]
+   cited: ['api:Mapping Service', 'd06#0', 'd06#1', 'd07#0', 'd13#1', 'graph:Platform Team|owns|Mapping Service', 'graph:Platform Team|owns|Mapping Service>Platform Team|owns|Vision Service'] | abstained: False
+   tools: ['vector_search', 'api_status', 'graph_local']
+
+web_search enabled? False

@@ -1,0 +1,15 @@
+graph: 26 entities, 30 relationships, 5 communities
+  community:0 ['Fleet API', 'Integration Team', 'Project Atlas', 'Rohan Das', 'Team Falcon', 'Vikram Rao']
+  community:1 ['GPU Cluster', 'Mapping Service', 'Navigation Service', 'Platform Team', 'Sana Iqbal', 'Vision Service']
+  community:2 ['Kavya Menon', 'Lina Fernandes', 'Medical Devices', 'Project Cedar', 'Safety Certification Process', 'Team Heron']
+  community:3 ['Arjun Mehta', 'Meera Rao', 'Northwind Robotics', 'Pune']
+  community:4 ['Priya Nair', 'Project Beacon', 'Team Osprey', 'Warehouse Automation']
+
+Q: local / multi-hop
+A: Project Atlas depends on Navigation Service. [graph:Project Atlas|depends_on|Navigation Service>Platform Team|owns|Navigation Service>Platform Team|can_access|GPU Cluster] Platform Team owns Navigation Service. [graph:Project Atlas|depends_on|Navigation Service>Platform Team|owns|Navigation Service>Platform Team|can_access|GPU Cluster] Project Atlas depends on the Navigation Service and the Fleet API. [d04#0] Platform Team owns Vision Service. [graph:Project Atlas|depends_on|Navigation Service>Platform Team|owns|Navigation Service>Platform Team|owns|Vision Service] The Navigation Service is owned by the Platform Team. [d06#0] Sana Iqbal leads Platform Team. [graph:Project Atlas|depends_on|Navigation Service>Platform Team|owns|Navigation Service>Sana Iqbal|leads|Platform Team] The Navigation Service depends on the Mapping Service. [d06#0] The Vision Service is owned by the Platform Team. [d06#0]
+   cited: ['d04#0', 'd06#0', 'graph:Project Atlas|depends_on|Navigation Service>Platform Team|owns|Navigation Service>Platform Team|can_access|GPU Cluster', 'graph:Project Atlas|depends_on|Navigation Service>Platform Team|owns|Navigation Service>Platform Team|owns|Vision Service', 'graph:Project Atlas|depends_on|Navigation Service>Platform Team|owns|Navigation Service>Sana Iqbal|leads|Platform Team'] | abstained: False
+
+Q: global / thematic
+A: The 2026 strategy prioritises reliability and sustainability. [d13#0] The company will reduce incident downtime, expand into Southeast Asia and invest in vision based perception across Atlas, Beacon and Cedar. [d13#0]
+   cited: ['d13#0'] | abstained: False
+saved data/processed/graph.json and graph.cypher (Cypher is generated text; not executed here)

@@ -1,0 +1,17 @@
+indexed 16 chunks
+
+Q: How many days of annual leave do employees get? [role=hr]
+A: Employees receive 24 days of annual leave each year. [d08#0] Employees work from the office three days a week under the hybrid policy. [d09#0]
+   cited: ['d08#0', 'd09#0'] | abstained: False
+
+Q: How many days of annual leave do employees get? [role=public]
+A: Employees work from the office three days a week under the hybrid policy. [d09#0]
+   cited: ['d09#0'] | abstained: False
+
+Q: What caused the March 2025 Mapping Service outage? [role=engineering]
+A: On 12 March 2025 a Mapping Service outage disrupted the Navigation Service. [d07#0]
+   cited: ['d07#0'] | abstained: False
+
+Q: What is the salary of the chief executive officer? [role=admin]
+A: The chief executive officer is Meera Rao. [d01#0]
+   cited: ['d01#0'] | abstained: False

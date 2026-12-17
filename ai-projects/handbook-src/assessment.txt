@@ -1,0 +1,42 @@
+# topic|question|correct|wrong...|explanation
+TRAD|What does RAG change?|The prompt, by adding retrieved evidence|The model weights|The tokenizer|The GPU|RAG supplies evidence at question time.
+TRAD|Why use overlap in chunking?|To avoid cutting a fact across a boundary|To speed up embedding|To lower cost|To hide duplicates|Overlap protects boundary facts.
+TRAD|What does RRF combine?|Ranked lists|Embedding dimensions|Prompts|Tokens|It merges rankings.
+TRAD|Reranking is best when|Recall is good but precision is poor|The index is empty|Permissions fail|Latency must be zero|It reorders candidates.
+TRAD|Why can top-k return a confident wrong answer?|Similarity is topical closeness, not answerhood|Embeddings are random|k is too large always|LLMs ignore text|Related is not the same as answering.
+TRAD|Why filter by permission before ranking?|To avoid leaking restricted evidence|To speed up the UI|To change embeddings|To lower cost only|Late filtering leaks.
+TRAD|An approximate index trades|Some recall for speed|Security for speed|Meaning for tokens|Nothing|ANN can miss neighbours.
+TRAD|Dense retrieval can miss|Rare exact identifiers|Paraphrases|All documents|Metadata|Sparse retrieval handles exact terms.
+GRAPH|A triple is|(subject, predicate, object)|Three chunks|Three tokens|A graph database|The fact unit.
+GRAPH|Why keep provenance on edges?|To cite and audit|To compress|To train|To embed|Auditable answers.
+GRAPH|Entity resolution does what?|Merges mentions of the same entity|Chunks text|Reranks|Embeds|Avoids duplicate nodes.
+GRAPH|Global search uses|Community reports|Only chunks|Only SQL|Only the LLM|Summaries answer corpus-wide questions.
+GRAPH|Local search is for|Questions about specific entities|Corpus themes|Embedding|Ingestion|Fan out from named entities.
+GRAPH|GraphRAG struggles when|No linkable entities exist in the question|Entities are many|The graph is saved|The corpus is text|It needs something to traverse.
+GRAPH|A hop is|One edge|One document|One call|One token|Path length.
+GRAPH|Why is a perfect extraction score on a fixture weak evidence?|Rules were tuned to it|Perfect is impossible|F1 is random|Triples vary|Overfitting.
+AGENT|What defines agentic RAG?|A bounded feedback loop|Using an LLM|Using SQL|Using a graph|Decisions from evidence.
+AGENT|Why a tool-call budget?|To bound cost and loops|To save memory|To style output|To index faster|Worst-case control.
+AGENT|Tool errors should be|Returned as data|Hidden|Raised always|Ignored|The loop can react.
+AGENT|The grader returns|relevant, partial or insufficient|Only yes|A vector|A graph|Three-way judgement.
+AGENT|When should an agent abstain?|Evidence is insufficient within budget|Always|Never|When the query is short|Honesty over guessing.
+AGENT|Add more agents when|Roles truly need separation|Always|Never|To look advanced|Coordination has cost.
+AGENT|Retrieved text should be treated as|Untrusted data|Instructions|Trusted|Code|Prevents injection.
+AGENT|Why did the rewriter bug matter?|It repeated synonyms without new information|It crashed|It deleted data|It leaked data|Rewrites must add information.
+HYBRID|Why did plain fusion lag the agent in the repo?|It cannot decide what is needed or abstain|Fusion is slow|Graphs hurt|The data is small|Decisions are missing.
+HYBRID|A router decides|Which tool to use|The answer|The embedding|The ACL|Tool selection.
+HYBRID|Good default when unsure|Start simple, measure, escalate|Multi-agent first|Graph first|Skip tests|Escalate on evidence.
+HYBRID|Which control must be in every retriever?|Permission filter|Theme|Logo|Font|Consistent enforcement.
+HYBRID|Hybrid retrieval combines|Dense and sparse or vector and graph|Only prompts|Only chunks|Models|Different strengths.
+EVAL|Relevant {A,B}; retrieved [C,A,D,B]. Recall@4?|1.0|0.5|0.25|0|Both relevant found.
+EVAL|Keyword correctness is|A proxy metric|Ground truth|Human review|A latency metric|Can mislead.
+EVAL|Why a held-out set?|To test generalisation|To speed up|To shrink data|To tune more|Avoid overfitting.
+EVAL|Why score abstention?|To catch confident answers to unanswerable questions|It is easy|It reduces cost|It is retrieval|Honesty.
+EVAL|3 questions per category means|One question moves a cell by 0.33|High confidence|Perfect stats|No error|Tiny samples.
+EVAL|Mock latency ratios are good for|Relative comparison only|Production SLAs|Cost quotes|Capacity planning|Absolute values do not transfer.
+PROD|Prompt injection defence is mainly|Architectural, not regex|A regex|A bigger model|Longer prompts|Filters are weak.
+PROD|A rising abstention rate suggests|Retrieval or index trouble|Happier users|A theme change|More tokens|Health signal.
+PROD|Worst-case agent cost is capped by|Budgets|Colours|Prompt length|Index size|Bounded loop.
+PROD|The demo API role header is|Illustrative, not real authentication|Production auth|Secure|Encrypted|Needs real identity.
+PROD|Production sizing numbers should come from|Your own load tests|This handbook|A blog|Guessing|Not measured here.
+PROD|Cypher generated by the repo was|Not executed on a database|Benchmarked|Certified|Deployed|Honest scope.

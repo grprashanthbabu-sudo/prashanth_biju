@@ -1,0 +1,152 @@
+[
+ [
+  "Northwind Robotics",
+  "headquartered_in",
+  "Pune"
+ ],
+ [
+  "Meera Rao",
+  "ceo_of",
+  "Northwind Robotics"
+ ],
+ [
+  "Arjun Mehta",
+  "leads",
+  "Warehouse Automation"
+ ],
+ [
+  "Arjun Mehta",
+  "reports_to",
+  "Meera Rao"
+ ],
+ [
+  "Warehouse Automation",
+  "owns",
+  "Project Atlas"
+ ],
+ [
+  "Warehouse Automation",
+  "owns",
+  "Project Beacon"
+ ],
+ [
+  "Team Falcon",
+  "builds",
+  "Project Atlas"
+ ],
+ [
+  "Lina Fernandes",
+  "leads",
+  "Medical Devices"
+ ],
+ [
+  "Lina Fernandes",
+  "reports_to",
+  "Meera Rao"
+ ],
+ [
+  "Medical Devices",
+  "owns",
+  "Project Cedar"
+ ],
+ [
+  "Team Heron",
+  "builds",
+  "Project Cedar"
+ ],
+ [
+  "Project Atlas",
+  "depends_on",
+  "Navigation Service"
+ ],
+ [
+  "Project Atlas",
+  "depends_on",
+  "Fleet API"
+ ],
+ [
+  "Rohan Das",
+  "leads",
+  "Team Falcon"
+ ],
+ [
+  "Project Beacon",
+  "depends_on",
+  "Vision Service"
+ ],
+ [
+  "Team Osprey",
+  "builds",
+  "Project Beacon"
+ ],
+ [
+  "Priya Nair",
+  "leads",
+  "Team Osprey"
+ ],
+ [
+  "Platform Team",
+  "owns",
+  "Navigation Service"
+ ],
+ [
+  "Navigation Service",
+  "depends_on",
+  "Mapping Service"
+ ],
+ [
+  "Platform Team",
+  "owns",
+  "Vision Service"
+ ],
+ [
+  "Vision Service",
+  "depends_on",
+  "GPU Cluster"
+ ],
+ [
+  "Integration Team",
+  "owns",
+  "Fleet API"
+ ],
+ [
+  "Platform Team",
+  "owns",
+  "Mapping Service"
+ ],
+ [
+  "Project Cedar",
+  "depends_on",
+  "Vision Service"
+ ],
+ [
+  "Sana Iqbal",
+  "leads",
+  "Platform Team"
+ ],
+ [
+  "Vikram Rao",
+  "leads",
+  "Integration Team"
+ ],
+ [
+  "Kavya Menon",
+  "leads",
+  "Team Heron"
+ ],
+ [
+  "Platform Team",
+  "can_access",
+  "GPU Cluster"
+ ],
+ [
+  "Mapping Service",
+  "disrupted",
+  "Navigation Service"
+ ],
+ [
+  "Project Cedar",
+  "depends_on",
+  "Safety Certification Process"
+ ]
+]
